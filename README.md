@@ -5,6 +5,7 @@
   <a href="https://dubak.tech"><img src="https://img.shields.io/badge/Website-dubak.tech-ff7a1a?style=flat-square"></a>
   <a href="https://pl.linkedin.com/in/mateusz-dubak-4aa1a413b"><img src="https://img.shields.io/badge/LinkedIn-Mateusz%20Dubak-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:mateusz@dubak.tech"><img src="https://img.shields.io/badge/Email-mateusz@dubak.tech-ea4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://buymeacoffee.com/dubaktech"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-dubaktech-ffdd00?style=flat-square&logo=buymeacoffee&logoColor=black"></a>
 </p>
 
 ---
@@ -14,7 +15,7 @@ I turn manual, repetitive IT work into automation, and the tools that work well 
 ### 🚀 Apps I ship
 | App | What it does | Tech |
 |---|---|---|
-| [**Bolid**](https://github.com/Racosti/Bolid) | Finds what slows games on a Windows PC and fixes it in one click, with undo | Rust + Tauri |
+| [**Bolid**](https://github.com/Racosti/Bolid) | Finds what slows games on a Windows PC and fixes it in one click, with undo. Measures FPS and hitches, tests the game server, spots CPU/GPU bottlenecks | Rust + Tauri |
 | [**DUBAK FileTools**](https://github.com/Racosti/dubak-filetools) | Cleans up a file share before a SharePoint / OneDrive migration; one exe, no admin | C# / WPF |
 | [**Lupa KSeF**](https://dubak.tech/lupa/) | Readable KSeF e-invoices, transfer files and a package for the accountant | Go |
 | [**Grosz**](https://dubak.tech/grosz/) | Bank-statement analysis that stays on your computer (Microsoft Store) | Go + WebView2 |
